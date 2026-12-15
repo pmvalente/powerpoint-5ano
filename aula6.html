@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aula 6 · Transições e animações — Apresentações 5.º ano</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23d35230'/><text x='50' y='72' font-size='64' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>P</text></svg>">
+  <style>
+    .demo-anim {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+      gap: 1rem;
+      margin: 1rem 0;
+    }
+    .demo-anim button {
+      font: inherit;
+      font-weight: 800;
+      background: #fff;
+      border: 2px solid var(--borda);
+      border-radius: var(--raio);
+      padding: 0.8rem;
+      cursor: pointer;
+      box-shadow: var(--sombra);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .demo-anim button:hover { border-color: var(--cor-aula); }
+    .palco {
+      height: 80px;
+      width: 100%;
+      background: var(--cor-aula-clara);
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      font-size: 2.6rem;
+    }
+    .palco span { display: inline-block; }
+    .a-aparecer { animation: aparecer 0.01s steps(1) both; }
+    .a-desvanecer { animation: desvanecer 1.2s ease both; }
+    .a-voar { animation: voar 1s ease-out both; }
+    .a-ampliar { animation: ampliar 1s ease-out both; }
+    .a-saltar { animation: saltar 1.1s ease both; }
+    .a-rodar { animation: rodar 1.1s ease-out both; }
+    @keyframes aparecer { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes desvanecer { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes voar { from { transform: translateY(120px); } to { transform: translateY(0); } }
+    @keyframes ampliar { from { transform: scale(0); } to { transform: scale(1); } }
+    @keyframes saltar {
+      0% { transform: translateY(-90px); opacity: 0; }
+      50% { transform: translateY(0); opacity: 1; }
+      70% { transform: translateY(-20px); }
+      100% { transform: translateY(0); }
+    }
+    @keyframes rodar { from { transform: rotate(-360deg) scale(0); } to { transform: rotate(0) scale(1); } }
+  </style>
+</head>
+<body class="aula-6">
+
+<header class="topo">
+  <div class="topo-dentro">
+    <a class="logo" href="index.html"><span class="logo-P">P</span> Apresentações 5.º ano</a>
+    <nav class="menu">
+      <a href="index.html">🏠 Início</a>
+      <a href="index.html#aulas" class="ativo">📚 Aulas</a>
+      <a href="ajuda.html">🆘 Socorro!</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="cabecalho-aula" data-emoji="✨">
+    <span class="numero">AULA 6 DE 10</span>
+    <h1>Transições e animações</h1>
+    <p>Hoje a tua apresentação vai ganhar movimento! Mas atenção: os melhores efeitos são os que se usam com calma. 😉</p>
+    <div class="tempo"><span>⏱️ 45 minutos</span><span>🟡 Nível: médio</span></div>
+  </div>
+
+  <div class="caixa objetivos">
+    <h2>Hoje vais aprender a…</h2>
+    <ul>
+      <li>Perceber a diferença entre <b>transição</b> e <b>animação</b>.</li>
+      <li>Pôr uma transição entre diapositivos.</li>
+      <li>Fazer o texto e as imagens aparecerem com uma animação.</li>
+      <li>Ver como fica e escolher efeitos com bom senso.</li>
+    </ul>
+  </div>
+
+  <h2>🤔 Transição ou animação?</h2>
+  <table>
+    <tr><th>Palavra</th><th>O que é</th><th>Exemplo</th></tr>
+    <tr><td><b>Transição</b> 🔀</td><td>O efeito que acontece quando <b>passas de um diapositivo para o seguinte</b>.</td><td>O diapositivo novo entra a deslizar, como a página de um livro a virar.</td></tr>
+    <tr><td><b>Animação</b> 🎬</td><td>O efeito de <b>uma coisa dentro do diapositivo</b> (um texto, uma imagem, uma forma).</td><td>A imagem do cão aparece a voar de baixo para cima.</td></tr>
+  </table>
+
+  <h2>🎬 Experimenta aqui!</h2>
+  <p>Clica nos botões para veres como são alguns efeitos de animação:</p>
+  <div class="demo-anim">
+    <button data-anim="a-aparecer"><div class="palco"><span>🚀</span></div>Aparecer</button>
+    <button data-anim="a-desvanecer"><div class="palco"><span>🚀</span></div>Desvanecer</button>
+    <button data-anim="a-voar"><div class="palco"><span>🚀</span></div>Voar Para Dentro</button>
+    <button data-anim="a-ampliar"><div class="palco"><span>🚀</span></div>Ampliar</button>
+    <button data-anim="a-saltar"><div class="palco"><span>🚀</span></div>Saltar</button>
+    <button data-anim="a-rodar"><div class="palco"><span>🚀</span></div>Rodar</button>
+  </div>
+
+  <h2>🔀 Passo a passo: pôr uma transição</h2>
+  <ol class="passos">
+    <li><p>Abre a tua apresentação <b>“Treino”</b> e clica no <b>segundo</b> diapositivo, na coluna da esquerda.</p></li>
+    <li>
+      <p>Clica no separador <span class="separador">Transições</span>.</p>
+      <div class="ppt">
+        <div class="ppt-separadores"><span>Base</span><span>Inserir</span><span>Estrutura</span><span class="on hl">Transições</span><span>Animações</span><span>Apresentação de Diapositivos</span></div>
+        <div class="ppt-ferramentas"><span>Nenhuma</span><span>Transformar</span><span>Desvanecer</span><span>Empurrar</span><span>Limpar</span><span>Dividir</span><span>▾</span><span>Opções de Efeito ▾</span><span class="hl">Aplicar a Todos</span></div>
+      </div>
+    </li>
+    <li><p>Clica numa transição, por exemplo <span class="btn-ppt">Empurrar</span>. O PowerPoint mostra-te logo como fica! 👀</p></li>
+    <li><p>Em <span class="btn-ppt">Opções de Efeito ▾</span> podes escolher a <b>direção</b> (de baixo, da direita, de cima…).</p></li>
+    <li><p>Gostaste? Clica em <span class="btn-ppt">Aplicar a Todos</span> para que <b>todos</b> os diapositivos tenham a mesma transição.</p></li>
+  </ol>
+  <div class="regra">
+    <strong>Dica de profissional</strong>
+    Usa <b>a mesma transição</b> em todos os diapositivos. Fica mais arrumado e a turma presta atenção ao que dizes, não aos efeitos.
+  </div>
+
+  <h2>🎬 Passo a passo: pôr uma animação</h2>
+  <ol class="passos">
+    <li><p>Clica no diapositivo <b>“O meu animal favorito”</b>.</p></li>
+    <li><p>Clica na <b>imagem</b> do animal para a selecionares (aparecem as bolinhas à volta).</p></li>
+    <li>
+      <p>Clica no separador <span class="separador">Animações</span>.</p>
+      <div class="ppt">
+        <div class="ppt-separadores"><span>Base</span><span>Inserir</span><span>Estrutura</span><span>Transições</span><span class="on hl">Animações</span><span>Apresentação de Diapositivos</span></div>
+        <div class="ppt-ferramentas"><span>Nenhuma</span><span style="color:#2f855a">★ Aparecer</span><span style="color:#2f855a">★ Desvanecer</span><span style="color:#2f855a">★ Voar Para Dentro</span><span style="color:#2f855a">★ Ampliar</span><span>▾</span><span>Opções de Efeito ▾</span><span>Painel de Animação</span></div>
+      </div>
+    </li>
+    <li>
+      <p>Escolhe uma animação de <b>entrada</b> (as estrelas <b style="color:#2f855a">verdes</b> ★), por exemplo <span class="btn-ppt">Voar Para Dentro</span>.</p>
+      <div class="sabias">
+        <strong>As cores das estrelas</strong>
+        ★ <b style="color:#2f855a">Verde</b> = <b>Entrada</b> (a coisa aparece). ★ <b style="color:#b7791f">Amarelo</b> = <b>Ênfase</b> (a coisa mexe-se para chamar a atenção). ★ <b style="color:#c53030">Vermelho</b> = <b>Saída</b> (a coisa desaparece).
+      </div>
+    </li>
+    <li><p>Vês um <b>número pequenino</b> (1) ao lado da imagem? Isso quer dizer que é a <b>primeira</b> animação deste diapositivo.</p></li>
+    <li><p>Agora clica no <b>balão de fala</b> e dá-lhe também uma animação. Ele fica com o número <b>2</b>: vai aparecer <b>depois</b> da imagem.</p></li>
+  </ol>
+  <div class="dica">
+    <strong>Como funciona durante a apresentação?</strong>
+    Cada vez que carregas numa tecla (ou clicas), aparece a animação seguinte: primeiro o animal 🐶, depois o balão 💬. Assim podes falar de cada coisa no momento certo!
+  </div>
+
+  <h2>▶️ Ver como fica</h2>
+  <ol class="passos">
+    <li><p>Clica no separador <span class="separador">Apresentação de Diapositivos</span> e depois em <span class="btn-ppt">Desde o Início</span>.</p></li>
+    <li><p>Carrega na tecla <span class="tecla">→</span> ou na <span class="tecla">Espaço</span> para avançar e vê as tuas transições e animações.</p></li>
+    <li><p>Para sair, carrega em <span class="tecla">Esc</span>.</p></li>
+  </ol>
+
+  <div class="comparar">
+    <div class="exemplo mau">
+      <div class="rotulo">❌ Exagero</div>
+      <div class="slide" style="background:#fff5f5">
+        <p style="font-size:1rem">🌀 Título a rodar<br>💥 Imagem a explodir<br>🎢 Cada palavra a saltar<br>🔊 Som de aplausos<br>🌪️ Transição diferente em cada diapositivo</p>
+      </div>
+      <div class="porque">A turma fica tonta e ninguém ouve o que dizes! 😵‍💫</div>
+    </div>
+    <div class="exemplo bom">
+      <div class="rotulo">✅ Na medida certa</div>
+      <div class="slide" style="background:#f0fff4">
+        <p style="font-size:1rem">🔀 A mesma transição suave em todos<br>✨ 1 ou 2 animações simples por diapositivo<br>🎯 Só onde ajudam a explicar</p>
+      </div>
+      <div class="porque">Os efeitos ajudam, mas a estrela continuas a ser tu! ⭐</div>
+    </div>
+  </div>
+
+  <h2>🗑️ Tirar um efeito</h2>
+  <p>Não gostaste? Seleciona a coisa (ou o diapositivo) e escolhe <span class="btn-ppt">Nenhuma</span>, no início da lista de animações ou de transições.</p>
+
+  <section class="missao" data-aula="6">
+    <h2>🎯 Missão da Aula 6</h2>
+    <ul>
+      <li><label><input type="checkbox" data-id="a"><span>Pus uma transição num diapositivo.</span></label></li>
+      <li><label><input type="checkbox" data-id="b"><span>Mudei a direção da transição em “Opções de Efeito”.</span></label></li>
+      <li><label><input type="checkbox" data-id="c"><span>Usei “Aplicar a Todos” para ter a mesma transição em toda a apresentação.</span></label></li>
+      <li><label><input type="checkbox" data-id="d"><span>Pus uma animação de entrada na imagem do animal.</span></label></li>
+      <li><label><input type="checkbox" data-id="e"><span>Pus uma animação no balão para aparecer depois da imagem (número 2).</span></label></li>
+      <li><label><input type="checkbox" data-id="f"><span>Vi a apresentação “Desde o Início” e saí com a tecla Esc.</span></label></li>
+    </ul>
+    <div class="progresso-missao"><span class="progresso-texto"></span><div class="barra"><div></div></div></div>
+  </section>
+
+  <section class="quiz">
+    <h2>🧠 Desafio rápido</h2>
+    <div class="pergunta" data-explica="A transição é o efeito de passagem entre diapositivos.">
+      <p>1. O efeito que acontece quando passo de um diapositivo para outro chama-se…</p>
+      <div class="opcoes">
+        <button>Animação</button>
+        <button data-certa>Transição</button>
+        <button>WordArt</button>
+      </div>
+      <div class="feedback" aria-live="polite"></div>
+    </div>
+    <div class="pergunta" data-explica="As estrelas verdes são animações de entrada.">
+      <p>2. As animações com estrela verde ★ servem para a coisa…</p>
+      <div class="opcoes">
+        <button data-certa>Aparecer (entrada)</button>
+        <button>Desaparecer (saída)</button>
+        <button>Mudar de cor</button>
+      </div>
+      <div class="feedback" aria-live="polite"></div>
+    </div>
+    <div class="pergunta" data-explica="Aplicar a Todos põe a mesma transição em todos os diapositivos.">
+      <p>3. Que botão uso para pôr a mesma transição em todos os diapositivos?</p>
+      <div class="opcoes">
+        <button>Opções de Efeito</button>
+        <button>Nenhuma</button>
+        <button data-certa>Aplicar a Todos</button>
+      </div>
+      <div class="feedback" aria-live="polite"></div>
+    </div>
+    <div class="pergunta" data-explica="Poucos efeitos e simples: a turma presta atenção a ti.">
+      <p>4. Qual é a melhor ideia?</p>
+      <div class="opcoes">
+        <button>Pôr 10 animações em cada diapositivo</button>
+        <button data-certa>Usar poucos efeitos e simples</button>
+        <button>Uma transição diferente em cada diapositivo</button>
+      </div>
+      <div class="feedback" aria-live="polite"></div>
+    </div>
+    <div class="resultado-quiz" aria-live="polite"></div>
+  </section>
+
+  <nav class="nav-aulas">
+    <a class="botao secundario" href="aula5.html">⬅ Aula 5</a>
+    <a class="botao" href="aula7.html">Aula 7: Apresentar ➜</a>
+  </nav>
+
+</main>
+
+<footer>
+  Feito com 🧡 para os alunos do 5.º ano · Apresentações em PowerPoint (Office 365)
+</footer>
+
+<script src="js/script.js"></script>
+<script>
+  // Demonstração das animações: volta a tocar o efeito a cada clique
+  document.querySelectorAll(".demo-anim button").forEach(function (b) {
+    var span = b.querySelector(".palco span");
+    var classe = b.getAttribute("data-anim");
+    b.addEventListener("click", function () {
+      span.classList.remove(classe);
+      span.style.opacity = "0";
+      setTimeout(function () {
+        span.style.opacity = "";
+        void span.offsetWidth;
+        span.classList.add(classe);
+      }, 300);
+    });
+  });
+</script>
+</body>
+</html>

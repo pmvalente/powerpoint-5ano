@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aula 4 · Imagens — Apresentações 5.º ano</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23d35230'/><text x='50' y='72' font-size='64' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>P</text></svg>">
+  <style>
+    .imagem-demo {
+      display: grid;
+      place-items: center;
+      padding: 2.5rem 1rem 1.5rem;
+      background: #fff;
+      border-radius: var(--raio);
+      box-shadow: var(--sombra);
+      margin: 1rem 0;
+    }
+    .imagem-sel {
+      position: relative;
+      width: 220px;
+      height: 150px;
+      border: 2px solid #6b9be0;
+      background: linear-gradient(#bfe3ff, #e7f6d8);
+      display: grid;
+      place-items: center;
+      font-size: 4.5rem;
+    }
+    .pega {
+      position: absolute;
+      width: 16px;
+      height: 16px;
+      background: #fff;
+      border: 2px solid #4a7fd0;
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+    }
+    .pega.canto { background: #48bb78; border-color: #22543d; width: 20px; height: 20px; }
+    .pega.lado { background: #fc8181; border-color: #9b2c2c; }
+    .rodar {
+      position: absolute;
+      left: 50%;
+      top: -34px;
+      transform: translateX(-50%);
+      font-size: 1.3rem;
+      line-height: 1;
+    }
+    .legenda-pegas { display: flex; gap: 1.2rem; flex-wrap: wrap; justify-content: center; margin-top: 1.5rem; font-size: 1rem; }
+    .legenda-pegas span { display: flex; align-items: center; gap: 0.4rem; }
+    .legenda-pegas i { display: inline-block; width: 16px; height: 16px; border-radius: 50%; border: 2px solid; }
+  </style>
+</head>
+<body class="aula-4">
+
+<header class="topo">
+  <div class="topo-dentro">
+    <a class="logo" href="index.html"><span class="logo-P">P</span> Apresentações 5.º ano</a>
+    <nav class="menu">
+      <a href="index.html">🏠 Início</a>
+      <a href="index.html#aulas" class="ativo">📚 Aulas</a>
+      <a href="ajuda.html">🆘 Socorro!</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="cabecalho-aula" data-emoji="🖼️">
+    <span class="numero">AULA 4 DE 10</span>
+    <h1>Imagens</h1>
+    <p>Uma imagem vale mais do que mil palavras! Hoje vais pôr imagens nos teus diapositivos e aprender a arrumá-las.</p>
+    <div class="tempo"><span>⏱️ 45 minutos</span><span>🟡 Nível: médio</span></div>
+  </div>
+
+  <div class="caixa objetivos">
+    <h2>Hoje vais aprender a…</h2>
+    <ul>
+      <li>Procurar e inserir imagens no PowerPoint.</li>
+      <li>Mudar o tamanho de uma imagem <b>sem a deformar</b>.</li>
+      <li>Mover e rodar imagens.</li>
+      <li>Pôr uma moldura bonita na imagem.</li>
+      <li>Usar imagens de forma segura e respeitar quem as fez.</li>
+    </ul>
+  </div>
+
+  <p>Abre a tua apresentação <b>“Treino”</b>. Vamos pôr imagens no “Tudo sobre mim”!</p>
+
+  <h2>🔎 Passo a passo: inserir uma imagem</h2>
+  <ol class="passos">
+    <li><p>Clica no diapositivo onde queres a imagem, por exemplo <b>“Do que eu gosto”</b>.</p></li>
+    <li>
+      <p>Clica no separador <span class="separador">Inserir</span> e depois em <span class="btn-ppt">Imagens ▾</span>.</p>
+      <div class="ppt">
+        <div class="ppt-separadores"><span>Ficheiro</span><span>Base</span><span class="on hl">Inserir</span><span>Desenhar</span><span>Estrutura</span><span>Transições</span></div>
+        <div class="ppt-ferramentas"><span>Novo Diapositivo</span><span>Tabela</span><span class="hl">🖼️ Imagens ▾</span><span>Formas</span><span>Ícones</span><span>Caixa de Texto</span><span>WordArt</span></div>
+      </div>
+    </li>
+    <li>
+      <p>Abre-se um pequeno menu. Escolhe <span class="btn-ppt">Imagens de Stock…</span></p>
+      <div class="dica">
+        <strong>Porquê “Imagens de Stock”?</strong>
+        São imagens de boa qualidade que a Microsoft deixa usar <b>de graça</b> nos teus trabalhos. São seguras e não tens de te preocupar com quem as fez. 👍
+      </div>
+    </li>
+    <li><p>Na caixa de pesquisa 🔍, escreve o que procuras, por exemplo <b>futebol</b> ou <b>gato</b>, e carrega em <span class="tecla">Enter ↵</span>.</p></li>
+    <li><p>Clica na imagem de que gostas (aparece um ✔). Podes escolher mais do que uma!</p></li>
+    <li><p>Clica no botão <span class="btn-ppt">Inserir</span>, em baixo. A imagem aparece no diapositivo! 🎉</p></li>
+  </ol>
+
+  <div class="sabias">
+    <strong>Outras opções do menu Imagens</strong>
+    <b>Imagens Online / do Bing</b> procura imagens na internet. <b>Este Dispositivo</b> serve para usares uma imagem que está guardada no computador. Usa estas só se o professor deixar.
+  </div>
+
+  <h2>📏 Mudar o tamanho, mover e rodar</h2>
+  <p>Quando clicas numa imagem, aparecem <b>bolinhas</b> à volta dela. Cada uma serve para uma coisa:</p>
+
+  <div class="imagem-demo" aria-label="Imagem selecionada com as bolinhas para mudar o tamanho">
+    <div class="imagem-sel">
+      🐱
+      <span class="rodar">🔄</span>
+      <span class="pega canto" style="left:0;top:0"></span>
+      <span class="pega lado" style="left:50%;top:0"></span>
+      <span class="pega canto" style="left:100%;top:0"></span>
+      <span class="pega lado" style="left:0;top:50%"></span>
+      <span class="pega lado" style="left:100%;top:50%"></span>
+      <span class="pega canto" style="left:0;top:100%"></span>
+      <span class="pega lado" style="left:50%;top:100%"></span>
+      <span class="pega canto" style="left:100%;top:100%"></span>
+    </div>
+    <div class="legenda-pegas">
+      <span><i style="background:#48bb78;border-color:#22543d"></i> <b>Cantos:</b> mudar o tamanho ✅</span>
+      <span><i style="background:#fc8181;border-color:#9b2c2c"></i> <b>Meio dos lados:</b> estica e deforma ❌</span>
+      <span>🔄 <b>Seta redonda:</b> rodar</span>
+    </div>
+  </div>
+
+  <ol class="passos">
+    <li><p><b>Mudar o tamanho:</b> põe o rato numa bolinha de um <b>canto</b>. O cursor fica com a forma de uma seta dupla ↘. Segura e arrasta para dentro (mais pequena) ou para fora (maior).</p></li>
+    <li><p><b>Mover:</b> põe o rato no <b>meio</b> da imagem. O cursor fica com 4 setas ✥. Segura e arrasta para onde quiseres.</p></li>
+    <li><p><b>Rodar:</b> segura a <b>seta redonda</b> 🔄 que está em cima da imagem e roda o rato.</p></li>
+  </ol>
+
+  <div class="comparar">
+    <div class="exemplo mau">
+      <div class="rotulo">❌ Deformada</div>
+      <div class="slide" style="align-items:center;background:#f7fafc">
+        <div style="font-size:3.5rem;transform:scaleX(2.3);">🐱</div>
+      </div>
+      <div class="porque">Puxaste pelo lado: o gato ficou esticado. Pobre gato! 😿</div>
+    </div>
+    <div class="exemplo bom">
+      <div class="rotulo">✅ Proporcional</div>
+      <div class="slide" style="align-items:center;background:#f7fafc">
+        <div style="font-size:3.5rem;">🐱</div>
+      </div>
+      <div class="porque">Puxaste pelo canto: o gato ficou com a forma certa.</div>
+    </div>
+  </div>
+
+  <h2>🖼️ Passo a passo: pôr uma moldura</h2>
+  <ol class="passos">
+    <li><p>Clica na imagem. Aparece lá em cima um separador novo chamado <span class="separador">Imagem</span>. Clica nele.</p></li>
+    <li><p>Vês vários <b>Estilos de Imagem</b>: com moldura branca, com sombra, com cantos redondos, em forma de círculo…</p></li>
+    <li><p>Clica num estilo para o experimentares. Escolhe o que fica melhor! 🖼️</p></li>
+  </ol>
+  <div class="dica">
+    <strong>Truque para arrumar tudo depressa</strong>
+    Depois de pores uma imagem, experimenta o <span class="btn-ppt">✨ Designer</span> (lembras-te da Aula 3?). Ele arruma o texto e a imagem por ti!
+  </div>
+
+  <h2>🛡️ Imagens com segurança e respeito</h2>
+  <div class="atencao">
+    <strong>Regras importantes</strong>
+    <ul style="margin:0.3rem 0 0">
+      <li>Não ponhas <b>fotografias tuas, dos teus colegas ou da tua família</b> sem autorização de um adulto.</li>
+      <li>Se encontrares uma imagem estranha ou que te deixe desconfortável, <b>fecha-a e avisa o professor</b>.</li>
+      <li>As imagens da internet têm um <b>dono</b> (quem as fez). Se usares imagens da internet, escreve de onde vieram no último diapositivo (vamos aprender isto na Aula 7).</li>
+    </ul>
+  </div>
+
+  <section class="missao" data-aula="4">
+    <h2>🎯 Missão da Aula 4</h2>
+    <ul>
+      <li><label><input type="checkbox" data-id="a"><span>Inseri uma imagem de stock no diapositivo “Do que eu gosto”.</span></label></li>
+      <li><label><input type="checkbox" data-id="b"><span>Inseri imagens em pelo menos mais 2 diapositivos.</span></label></li>
+      <li><label><input type="checkbox" data-id="c"><span>Mudei o tamanho de uma imagem pelos cantos (sem a deformar).</span></label></li>
+      <li><label><input type="checkbox" data-id="d"><span>Movi uma imagem para outro sítio do diapositivo.</span></label></li>
+      <li><label><input type="checkbox" data-id="e"><span>Rodei uma imagem (e voltei a pô-la direita, se quis).</span></label></li>
+      <li><label><input type="checkbox" data-id="f"><span>Pus uma moldura (estilo de imagem) numa imagem.</span></label></li>
+    </ul>
+    <div class="progresso-missao"><span class="progresso-texto"></span><div class="barra"><div></div></div></div>
+  </section>
+
+  <section class="quiz">
+    <h2>🧠 Desafio rápido</h2>
+    <div class="pergunta" data-explica="O botão Imagens está no separador Inserir.">
+      <p>1. Em que separador encontro o botão “Imagens”?</p>
+      <div class="opcoes">
+        <button>Base</button>
+        <button data-certa>Inserir</button>
+        <button>Estrutura</button>
+      </div>
+      <div class="feedback" aria-live="polite"></div>
+    </div>
+    <div class="pergunta" data-explica="Pelos cantos, a imagem fica com a forma certa.">
+      <p>2. Para aumentar uma imagem sem a deformar, puxo pelas bolinhas…</p>
+      <div class="opcoes">
+        <button data-certa>dos cantos</button>
+        <button>do meio dos lados</button>
+        <button>de qualquer sítio, tanto faz</button>
+      </div>
+      <div class="feedback" aria-live="polite"></div>
+    </div>
+    <div class="pergunta" data-explica="As Imagens de Stock podem ser usadas de graça nos trabalhos.">
+      <p>3. Que imagens são seguras e grátis para usar?</p>
+      <div class="opcoes">
+        <button>Qualquer imagem da internet</button>
+        <button data-certa>As Imagens de Stock do PowerPoint</button>
+        <button>Fotos dos colegas tiradas no recreio</button>
+      </div>
+      <div class="feedback" aria-live="polite"></div>
+    </div>
+    <div class="pergunta" data-explica="Se algo te deixa desconfortável, fecha e avisa um adulto.">
+      <p>4. Encontrei uma imagem estranha. O que faço?</p>
+      <div class="opcoes">
+        <button>Mostro aos colegas</button>
+        <button>Ponho na apresentação</button>
+        <button data-certa>Fecho e aviso o professor</button>
+      </div>
+      <div class="feedback" aria-live="polite"></div>
+    </div>
+    <div class="resultado-quiz" aria-live="polite"></div>
+  </section>
+
+  <nav class="nav-aulas">
+    <a class="botao secundario" href="aula3.html">⬅ Aula 3</a>
+    <a class="botao" href="aula5.html">Aula 5: Formas, ícones e WordArt ➜</a>
+  </nav>
+
+</main>
+
+<footer>
+  Feito com 🧡 para os alunos do 5.º ano · Apresentações em PowerPoint (Office 365)
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
