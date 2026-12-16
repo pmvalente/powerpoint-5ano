@@ -50,7 +50,7 @@
   </div>
 
   <h2>🔁 A receita para cada diapositivo</h2>
-  <p>Repete estes passos para <b>cada</b> diapositivo, um de cada vez. Tens cerca de <b>5 minutos</b> para cada um. ⏱️</p>
+  <p>Repete estes passos para <b>cada</b> diapositivo, um de cada vez. Tens cerca de <b>6 minutos</b> para cada um. ⏱️ Começa pelos <b>4 diapositivos principais</b> e pela curiosidade; o diapositivo extra fica para o fim, se sobrar tempo.</p>
   <ol class="passos">
     <li><p><b>Título</b> ✔ — já está feito desde a última aula!</p></li>
     <li><p><b>Pesquisa</b> 🔎 — procura a informação (no livro, nos sites que o professor indicou…). Escreve a fonte no diapositivo <b>Fontes</b> logo que a usares, para não te esqueceres.</p></li>
@@ -131,7 +131,7 @@
     function ler(c) { try { return localStorage.getItem("ppt5-ficha-" + c) || ""; } catch (e) { return ""; } }
     var campos = [
       ["tema", "🎯 Tema"], ["titulo", "📕 Título"], ["d2", "2."], ["d3", "3."], ["d4", "4."],
-      ["d5", "5."], ["d6", "6."], ["d7", "7. Curiosidade"], ["imagens", "🖼️ Imagens"], ["pesquisa", "🔎 Pesquisa"]
+      ["d5", "5."], ["d6", "6. ⭐ Extra"], ["d7", "7. Curiosidade"], ["imagens", "🖼️ Imagens"], ["pesquisa", "🔎 Pesquisa"]
     ];
     var linhas = campos.filter(function (c) { return ler(c[0]).trim(); });
     if (!linhas.length) return;
