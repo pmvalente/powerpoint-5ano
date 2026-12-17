@@ -17,6 +17,40 @@ Cada aula tem uma **Missão** (lista de tarefas que fica guardada no browser) e 
 | `css/estilo.css` | Aspeto do site |
 | `js/script.js` | Missões, desafios, ficha de planeamento e progresso |
 
+## Ícones dos botões
+
+Os nomes dos botões do PowerPoint aparecem com um pequeno desenho, parecido com o do PowerPoint (não são as imagens oficiais). Os desenhos estão no `css/estilo.css`; a pasta `img/icones/` tem cópias só para esta tabela.
+
+**Botão com caixa** (nome do botão escrito):
+
+| Ícone | Botão | Como escrever no HTML |
+|---|---|---|
+| <img src="img/icones/em-branco.svg" width="22" alt=""> | Apresentação em branco | `<span class="btn-ppt ic ic-em-branco">…</span>` |
+| <img src="img/icones/novo-diap.svg" width="22" alt=""> | Novo Diapositivo | `<span class="btn-ppt ic ic-novo-diap">…</span>` |
+| <img src="img/icones/designer.svg" width="22" alt=""> | Designer | `<span class="btn-ppt ic ic-designer">…</span>` |
+| <img src="img/icones/imagens.svg" width="22" alt=""> | Imagens | `<span class="btn-ppt ic ic-imagens">…</span>` |
+| <img src="img/icones/stock.svg" width="22" alt=""> | Imagens de Stock | `<span class="btn-ppt ic ic-stock">…</span>` |
+| <img src="img/icones/formas.svg" width="22" alt=""> | Formas | `<span class="btn-ppt ic ic-formas">…</span>` |
+| <img src="img/icones/icones.svg" width="22" alt=""> | Ícones | `<span class="btn-ppt ic ic-icones">…</span>` |
+| <img src="img/icones/caixa-texto.svg" width="22" alt=""> | Caixa de Texto | `<span class="btn-ppt ic ic-caixa-texto">…</span>` |
+| <img src="img/icones/wordart.svg" width="22" alt=""> | WordArt | `<span class="btn-ppt ic ic-wordart">…</span>` |
+| <img src="img/icones/aplicar-todos.svg" width="22" alt=""> | Aplicar a Todos | `<span class="btn-ppt ic ic-aplicar-todos">…</span>` |
+| <img src="img/icones/desde-inicio.svg" width="22" alt=""> | Desde o Início | `<span class="btn-ppt ic ic-desde-inicio">…</span>` |
+| <img src="img/icones/partilhar.svg" width="22" alt=""> | Partilhar | `<span class="btn-ppt ic ic-partilhar">…</span>` |
+| <img src="img/icones/eliminar-diap.svg" width="22" alt=""> | Eliminar Diapositivo | `<span class="btn-ppt ic ic-eliminar-diap">…</span>` |
+| <img src="img/icones/anular.svg" width="22" alt=""> | Anular (botão só com o ícone) | `<span class="btn-ppt ic ic-anular" role="img" aria-label="Anular"></span>` |
+
+Nos desenhos do friso (`.ppt-ferramentas`) usa-se o mesmo ícone sem `btn-ppt`, por exemplo `<span class="ic ic-formas">Formas</span>`.
+
+**Ícone sozinho** (no meio de uma frase):
+
+| Ícone | O que é | Como escrever no HTML |
+|---|---|---|
+| <img src="img/icones/onedrive.svg" width="22" alt=""> | nuvem do OneDrive | `<span class="ic-so ic-onedrive" role="img" aria-label="…"></span>` |
+| <img src="img/icones/guardado.svg" width="22" alt=""> | “Guardado” (nuvem com visto) | `<span class="ic-so ic-guardado" role="img" aria-label="…"></span>` |
+| <img src="img/icones/pesquisa.svg" width="22" alt=""> | caixa de pesquisa (lupa) | `<span class="ic-so ic-pesquisa" role="img" aria-label="…"></span>` |
+| <img src="img/icones/alcas.svg" width="22" alt=""> | bolinhas dos cantos de uma imagem | `<span class="ic-so ic-alcas" role="img" aria-label="…"></span>` |
+
 ## Como publicar no GitHub Pages
 
 1. Crie uma conta em [github.com](https://github.com) (se ainda não tiver).
