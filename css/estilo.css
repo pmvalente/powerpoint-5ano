@@ -871,3 +871,11 @@ details.problema .resposta { padding: 0.4rem 1.3rem 1rem; }
 .ppt-variantes { background: #fff; padding: 0.6rem 0.8rem; border-top: 1px solid #ddd; }
 .ppt-variantes > b { display: block; margin-bottom: 0.4rem; }
 .ppt-variantes .ppt-variante { width: 5.5rem; height: 3.2rem; justify-content: flex-end; margin-right: 0.4rem; }
+
+/* Menu que se abre num botão do friso (ex.: Fundo ▾). Cada opção é um <span>; .apagado = opção cinzenta. */
+.ppt-lista { background: #fff; padding: 0.6rem 0.8rem; display: flex; flex-direction: column; gap: 0.3rem; max-width: 18rem; }
+.ppt-lista > b { margin-bottom: 0.2rem; }
+.ppt-lista span { padding: 0.3rem 0.5rem; border-radius: 4px; display: flex; align-items: center; }
+.ppt-lista span i { margin-left: auto; font-style: normal; }
+.ppt-lista .apagado { color: #aaa; }
+.ppt-lista .ic::before { content: ""; display: inline-block; width: 1.15em; height: 1.15em; margin-right: 0.4rem; background-repeat: no-repeat; background-position: center; background-size: contain; }
