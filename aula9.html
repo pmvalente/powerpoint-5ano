@@ -44,9 +44,14 @@
 
   <div class="caixa" id="o-meu-plano">
     <h2 style="margin-top:0">📝 O teu plano (da Aula 8)</h2>
-    <div id="plano-conteudo">
-      <p>Ainda não há plano guardado neste computador. Se o fizeste noutro computador ou em papel, usa esse. Ou <a href="aula8.html#ficha">preenche a ficha agora</a>.</p>
-    </div>
+    <p>Vai buscar a ficha que guardaste na última aula:</p>
+    <ol>
+      <li>Vai a <span class="tecla">office.com</span> e abre o <b>OneDrive</b> <span class="ic-so ic-onedrive" role="img" aria-label="nuvem do OneDrive"></span>.</li>
+      <li>Em <b>Os meus ficheiros</b>, procura o PDF que começa por <b>Ficha</b> e clica nele para o abrires.</li>
+      <li>Deixa-o aberto num separador do browser e abre o teu <b>Projeto</b> no PowerPoint noutro separador. Assim podes ir espreitar o plano sempre que quiseres. 👀</li>
+    </ol>
+    <p>Não encontras a ficha? Os títulos que escreveste nos diapositivos já te mostram o plano. Se precisares, <a href="aula8.html#ficha">preenche a ficha outra vez</a>.</p>
+    <div id="plano-conteudo"></div>
   </div>
 
   <h2>🔁 A receita para cada diapositivo</h2>
@@ -147,7 +152,7 @@
       td.style.whiteSpace = "pre-line";
     });
     var alvo = document.getElementById("plano-conteudo");
-    alvo.innerHTML = "";
+    alvo.innerHTML = "<p><b>Neste computador ainda está este plano.</b> Confirma se é o teu!</p>";
     alvo.appendChild(tabela);
   })();
 </script>

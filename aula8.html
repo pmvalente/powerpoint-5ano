@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="css/estilo.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23d35230'/><text x='50' y='72' font-size='64' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>P</text></svg>">
 </head>
-<body class="aula-8">
+<body class="aula-8 imprimir-so-ficha">
 
 <header class="topo">
   <div class="topo-dentro">
@@ -36,7 +36,7 @@
     <h2>Hoje vais…</h2>
     <ul>
       <li>Escolher o tema da tua apresentação.</li>
-      <li>Preencher a <b>ficha de planeamento</b>.</li>
+      <li>Preencher a <b>ficha de planeamento</b> e guardá-la em PDF no teu <b>OneDrive</b>.</li>
       <li>Criar a apresentação nova, com a capa e os títulos de todos os diapositivos.</li>
       <li>Escolher o design (tema e cores).</li>
     </ul>
@@ -102,7 +102,11 @@
   </div>
 
   <h2 id="ficha">📝 A minha ficha de planeamento</h2>
-  <p>Escreve aqui o teu plano. Fica <b>guardado neste computador</b> automaticamente. Também o podes imprimir.</p>
+  <p>Escreve aqui o teu plano. Vais precisar dele na próxima aula!</p>
+  <div class="atencao">
+    <strong>Esta página não guarda a ficha para sempre!</strong>
+    Os computadores da escola <b>apagam tudo</b> quando são desligados. Quando acabares a ficha, guarda-a em <b>PDF no teu OneDrive</b>. Os passos estão logo <a href="#guardar-ficha">a seguir à ficha</a>.
+  </div>
 
   <div class="caixa ficha">
     <label for="f-tema">🎯 O meu tema é:</label>
@@ -135,14 +139,28 @@
 
     <p class="guardado" aria-live="polite"></p>
     <p class="nao-imprimir" style="display:flex;gap:0.6rem;flex-wrap:wrap">
-      <button class="botao" type="button" data-imprimir>🖨️ Imprimir a ficha</button>
+      <button class="botao" type="button" data-imprimir>📄 Guardar a ficha em PDF</button>
       <button class="botao secundario" type="button" data-limpar-ficha>🧽 Apagar tudo</button>
     </p>
   </div>
 
   <div class="sabias">
     <strong>Mostra o plano ao professor</strong>
-    Antes de começares no PowerPoint, mostra a tua ficha ao professor. Ele pode dar-te ideias boas! 💡
+    Antes de guardares a ficha, mostra-a ao professor. Ele pode dar-te ideias boas! 💡
+  </div>
+
+  <h2 id="guardar-ficha">💾 Passo a passo: guardar a ficha no OneDrive</h2>
+  <ol class="passos">
+    <li><p>No fim da ficha, clica em <b>📄 Guardar a ficha em PDF</b>. Abre-se a janela de impressão.</p></li>
+    <li><p>Onde se escolhe a impressora, escolhe <b>Guardar como PDF</b>. Depois clica em <b>Guardar</b>.</p></li>
+    <li><p>Escolhe a pasta <b>Transferências</b> e clica outra vez em <b>Guardar</b>. O ficheiro chama-se <i>Ficha - </i> e o nome do teu tema.</p></li>
+    <li><p>Abre um separador novo no browser, vai a <span class="tecla">office.com</span> e abre o <b>OneDrive</b> <span class="ic-so ic-onedrive" role="img" aria-label="nuvem do OneDrive"></span>. Clica em <b>Os meus ficheiros</b>.</p></li>
+    <li><p>Clica no botão com o <b>+</b>, escolhe a opção de <b>carregar ficheiros</b> e procura a tua ficha na pasta <b>Transferências</b>.</p></li>
+    <li><p>Confirma: a ficha já aparece na lista do OneDrive? Então está segura! ✅</p></li>
+  </ol>
+  <div class="atencao">
+    <strong>A pasta Transferências não chega!</strong>
+    Ela também se apaga quando o computador é desligado. A ficha só está segura quando a vires no <b>OneDrive</b>.
   </div>
 
   <h2>🛠️ Passo a passo: criar a apresentação do projeto</h2>
@@ -166,6 +184,7 @@
       <li><label><input type="checkbox" data-id="a"><span>Escolhi o meu tema.</span></label></li>
       <li><label><input type="checkbox" data-id="b"><span>Preenchi a ficha de planeamento.</span></label></li>
       <li><label><input type="checkbox" data-id="c"><span>Mostrei o plano ao professor.</span></label></li>
+      <li><label><input type="checkbox" data-id="h"><span>Guardei a ficha em PDF no meu OneDrive.</span></label></li>
       <li><label><input type="checkbox" data-id="d"><span>Criei a apresentação nova com o nome “Projeto - Nome - Tema”.</span></label></li>
       <li><label><input type="checkbox" data-id="e"><span>Fiz a capa.</span></label></li>
       <li><label><input type="checkbox" data-id="f"><span>Criei todos os diapositivos com os títulos.</span></label></li>

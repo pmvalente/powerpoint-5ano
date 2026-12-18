@@ -124,7 +124,7 @@
     campo.addEventListener("input", function () {
       gravar(chave, campo.value);
       if (avisoGuardado) {
-        avisoGuardado.textContent = "✔ Guardado neste computador";
+        avisoGuardado.textContent = "✔ Guardado só por agora. No fim, guarda o PDF no OneDrive!";
         clearTimeout(temporizador);
         temporizador = setTimeout(function () { avisoGuardado.textContent = ""; }, 2000);
       }
@@ -133,6 +133,25 @@
 
   var botaoImprimir = document.querySelector("[data-imprimir]");
   if (botaoImprimir) botaoImprimir.addEventListener("click", function () { window.print(); });
+
+  /* Ao imprimir (ou guardar em PDF) a ficha da Aula 8:
+     - cada caixa é trocada por um texto normal, para não cortar respostas compridas;
+     - o título da página muda, porque é ele que dá o nome ao ficheiro PDF. */
+  if (document.body.classList.contains("imprimir-so-ficha")) {
+    var tituloPagina = document.title;
+    window.addEventListener("beforeprint", function () {
+      document.querySelectorAll(".copia-impressao").forEach(function (c) { c.remove(); });
+      campos.forEach(function (campo) {
+        var copia = document.createElement("div");
+        copia.className = "copia-impressao";
+        copia.textContent = campo.value;
+        campo.after(copia);
+      });
+      var tema = document.getElementById("f-tema").value.replace(/[\\/:*?"<>|]/g, " ").trim();
+      document.title = "Ficha - " + (tema || "o meu projeto");
+    });
+    window.addEventListener("afterprint", function () { document.title = tituloPagina; });
+  }
 
   var botaoLimpar = document.querySelector("[data-limpar-ficha]");
   if (botaoLimpar) {
