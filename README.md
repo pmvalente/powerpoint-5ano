@@ -39,6 +39,11 @@ Os nomes dos botões do PowerPoint aparecem com um pequeno desenho, parecido com
 | <img src="img/icones/partilhar.svg" width="22" alt=""> | Partilhar | `<span class="btn-ppt ic ic-partilhar">…</span>` |
 | <img src="img/icones/eliminar-diap.svg" width="22" alt=""> | Eliminar Diapositivo | `<span class="btn-ppt ic ic-eliminar-diap">…</span>` |
 | <img src="img/icones/anular.svg" width="22" alt=""> | Anular (botão só com o ícone) | `<span class="btn-ppt ic ic-anular" role="img" aria-label="Anular"></span>` |
+| <img src="img/icones/colar.svg" width="22" alt=""> | Colar (só ícone) | `<span class="btn-ppt ic ic-colar">…</span>` |
+| <img src="img/icones/pincel.svg" width="22" alt=""> | Pincel de Formatação (só ícone) | `<span class="btn-ppt ic ic-pincel">…</span>` |
+| <img src="img/icones/eliminar.svg" width="22" alt=""> | Eliminar (só ícone) | `<span class="btn-ppt ic ic-eliminar">…</span>` |
+| <img src="img/icones/esquema.svg" width="22" alt=""> | Esquema | `<span class="btn-ppt ic ic-esquema">…</span>` |
+| <img src="img/icones/ocultar.svg" width="22" alt=""> | Ocultar Diapositivo (só ícone) | `<span class="btn-ppt ic ic-ocultar">…</span>` |
 
 Nos desenhos do friso (`.ppt-ferramentas`) usa-se o mesmo ícone sem `btn-ppt`, por exemplo `<span class="ic ic-formas">Formas</span>`.
 
