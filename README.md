@@ -33,7 +33,7 @@ Os nomes dos botões do PowerPoint aparecem com um pequeno desenho, parecido com
 | <img src="img/icones/formas.svg" width="22" alt=""> | Formas | `<span class="btn-ppt ic ic-formas">…</span>` |
 | <img src="img/icones/icones.svg" width="22" alt=""> | Ícones | `<span class="btn-ppt ic ic-icones">…</span>` |
 | <img src="img/icones/caixa-texto.svg" width="22" alt=""> | Caixa de Texto | `<span class="btn-ppt ic ic-caixa-texto">…</span>` |
-| <img src="img/icones/wordart.svg" width="22" alt=""> | WordArt | `<span class="btn-ppt ic ic-wordart">…</span>` |
+| <img src="img/icones/smartart.svg" width="22" alt=""> | SmartArt | `<span class="btn-ppt ic ic-smartart">…</span>` |
 | <img src="img/icones/aplicar-todos.svg" width="22" alt=""> | Aplicar a Todos | `<span class="btn-ppt ic ic-aplicar-todos">…</span>` |
 | <img src="img/icones/desde-inicio.svg" width="22" alt=""> | Desde o Início | `<span class="btn-ppt ic ic-desde-inicio">…</span>` |
 | <img src="img/icones/partilhar.svg" width="22" alt=""> | Partilhar | `<span class="btn-ppt ic ic-partilhar">…</span>` |
