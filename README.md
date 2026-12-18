@@ -44,6 +44,8 @@ Os nomes dos botões do PowerPoint aparecem com um pequeno desenho, parecido com
 | <img src="img/icones/eliminar.svg" width="22" alt=""> | Eliminar (só ícone) | `<span class="btn-ppt ic ic-eliminar">…</span>` |
 | <img src="img/icones/esquema.svg" width="22" alt=""> | Esquema | `<span class="btn-ppt ic ic-esquema">…</span>` |
 | <img src="img/icones/ocultar.svg" width="22" alt=""> | Ocultar Diapositivo (só ícone) | `<span class="btn-ppt ic ic-ocultar">…</span>` |
+| <img src="img/icones/tamanho.svg" width="22" alt=""> | Tamanho do Diapositivo | `<span class="btn-ppt ic ic-tamanho">…</span>` |
+| <img src="img/icones/fundo.svg" width="22" alt=""> | Fundo | `<span class="btn-ppt ic ic-fundo">…</span>` |
 
 Nos desenhos do friso (`.ppt-ferramentas`) usa-se o mesmo ícone sem `btn-ppt`, por exemplo `<span class="ic ic-formas">Formas</span>`.
 
