@@ -29,7 +29,7 @@ Os nomes dos botões do PowerPoint aparecem com um pequeno desenho, parecido com
 | <img src="img/icones/novo-diap.svg" width="22" alt=""> | Novo Diapositivo | `<span class="btn-ppt ic ic-novo-diap">…</span>` |
 | <img src="img/icones/designer.svg" width="22" alt=""> | Designer | `<span class="btn-ppt ic ic-designer">…</span>` |
 | <img src="img/icones/imagens.svg" width="22" alt=""> | Imagens | `<span class="btn-ppt ic ic-imagens">…</span>` |
-| <img src="img/icones/stock.svg" width="22" alt=""> | Imagens de Stock | `<span class="btn-ppt ic ic-stock">…</span>` |
+| <img src="img/icones/stock.svg" width="22" alt=""> | Imagens do Banco de Imagens | `<span class="btn-ppt ic ic-stock">…</span>` |
 | <img src="img/icones/formas.svg" width="22" alt=""> | Formas | `<span class="btn-ppt ic ic-formas">…</span>` |
 | <img src="img/icones/icones.svg" width="22" alt=""> | Ícones | `<span class="btn-ppt ic ic-icones">…</span>` |
 | <img src="img/icones/caixa-texto.svg" width="22" alt=""> | Caixa de Texto | `<span class="btn-ppt ic ic-caixa-texto">…</span>` |
@@ -46,6 +46,8 @@ Os nomes dos botões do PowerPoint aparecem com um pequeno desenho, parecido com
 | <img src="img/icones/ocultar.svg" width="22" alt=""> | Ocultar Diapositivo (só ícone) | `<span class="btn-ppt ic ic-ocultar">…</span>` |
 | <img src="img/icones/tamanho.svg" width="22" alt=""> | Tamanho do Diapositivo | `<span class="btn-ppt ic ic-tamanho">…</span>` |
 | <img src="img/icones/fundo.svg" width="22" alt=""> | Fundo | `<span class="btn-ppt ic ic-fundo">…</span>` |
+| <img src="img/icones/tabela.svg" width="22" alt=""> | Tabela (só ícone) | `<span class="btn-ppt ic ic-tabela">…</span>` |
+| <img src="img/icones/video.svg" width="22" alt=""> | Vídeo | `<span class="btn-ppt ic ic-video">…</span>` |
 
 Nos desenhos do friso (`.ppt-ferramentas`) usa-se o mesmo ícone sem `btn-ppt`, por exemplo `<span class="ic ic-formas">Formas</span>`.
 
